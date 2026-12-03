@@ -1,7 +1,7 @@
 {
   "name": "client",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -33,5 +33,17 @@
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.18",
     "vite": "^7.2.4"
+  },
+  "description": "Frontend React/Vite SPA for the RMD unofficial portal.",
+  "license": "MIT",
+  "author": {
+    "name": "Elvan Parthasarathy",
+    "email": "elvanpartha@gmail.com",
+    "url": "https://elvannavil.vercel.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElvanParthasarathy/RMD.git",
+    "directory": "client"
   }
 }

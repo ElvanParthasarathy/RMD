@@ -14,5 +14,24 @@
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
-  }
+  },
+  "description": "Unofficial RMD Engineering College portal monorepo with React/Vite client and Express scraper backend.",
+  "license": "MIT",
+  "author": {
+    "name": "Elvan Parthasarathy",
+    "email": "elvanpartha@gmail.com",
+    "url": "https://elvannavil.vercel.app"
+  },
+  "homepage": "https://rmd-rho.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElvanParthasarathy/RMD.git"
+  },
+  "keywords": [
+    "react",
+    "express",
+    "vite",
+    "monorepo",
+    "rmd"
+  ]
 }
