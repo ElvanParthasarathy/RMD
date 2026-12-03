@@ -18,7 +18,7 @@
     "nodemon": "^3.0.3"
   },
   "description": "Express + Cheerio backend API and scrapers for the RMD unofficial portal.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": {
     "name": "Elvan Parthasarathy",
     "email": "elvanpartha@gmail.com",
